@@ -1,0 +1,15 @@
+{
+  "name": "firefoxsummarize",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Firefox extension: right-click selection to summarize via OpenAI-compatible API.",
+  "scripts": {
+    "lint": "web-ext lint",
+    "build": "web-ext build --overwrite-dest",
+    "run": "web-ext run",
+    "sign": "web-ext sign --channel=unlisted"
+  },
+  "devDependencies": {
+    "web-ext": "^8.3.0"
+  }
+}

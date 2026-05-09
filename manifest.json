@@ -21,7 +21,7 @@
   },
   "browser_specific_settings": {
     "gecko": {
-      "id": "summarize-selection@local",
+      "id": "summarize-selection@isolyth.github.io",
       "strict_min_version": "115.0"
     }
   }

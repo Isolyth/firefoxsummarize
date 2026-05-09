@@ -1,5 +1,6 @@
-*.xpi
-*.zip
-web-ext-artifacts/
 node_modules/
+web-ext-artifacts/
 .DS_Store
+
+# Don't commit unsigned/dev builds, but DO commit signed releases under dist/
+*.zip
