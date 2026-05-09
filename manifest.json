@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Summarize Selection",
+  "version": "0.1.0",
+  "description": "Right-click selected text to get an OpenAI-powered summary in a popup.",
+  "permissions": ["contextMenus", "storage", "scripting", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "summarize-selection@local",
+      "strict_min_version": "115.0"
+    }
+  }
+}
